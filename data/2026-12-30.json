@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-30",
+  "weekday": "수요일",
+  "generated_at": "09:30",
+  "summary": [
+    "코스피 -1.6%(5,155.75), 코스닥 +0.7%(766.94)",
+    "거래대금 상위: 삼성전자 -3.0%, SK하이닉스 -3.5%, KODEX 코스닥150레버리지 +1.3%",
+    "급등 뷰노 +29.9% · 급락 엘티씨 -9.6%",
+    "美 전일 나스닥 -0.6%, S&P500 -0.3% · 원/달러 1,334원",
+    "⭐ 관심: 삼성전자 -3.0%, SK하이닉스 -3.5%, 현대차 +0.3%, NAVER +0.6%, 카카오 +0.6%"
+  ],
+  "indices": [
+    {
+      "name": "KOSPI",
+      "price": 5155.75,
+      "change": -82.69,
+      "rate": -1.58
+    },
+    {
+      "name": "KOSDAQ",
+      "price": 766.94,
+      "change": 5.14,
+      "rate": 0.67
+    }
+  ],
+  "us": [
+    {
+      "name": "S&P 500",
+      "price": 7393.4,
+      "change": -25.57,
+      "rate": -0.34
+    },
+    {
+      "name": "NASDAQ",
+      "price": 24936.33,
+      "change": -154.3,
+      "rate": -0.61
+    },
+    {
+      "name": "Dow",
+      "price": 50455.94,
+      "change": -25.98,
+      "rate": -0.05
+    },
+    {
+      "name": "원/달러",
+      "price": 1334.47,
+      "change": -2.67,
+      "rate": -0.2
+    }
+  ],
+  "top_value": [
+    {
+      "name": "삼성전자",
+      "code": "005930",
+      "market": "KOSPI",
+      "price": 175600.0,
+      "rate": -3.04
+    },
+    {
+      "name": "SK하이닉스",
+      "code": "000660",
+      "market": "KOSPI",
+      "price": 1116000.0,
+      "rate": -3.54
+    },
+    {
+      "name": "KODEX 코스닥150레버리지",
+      "code": "233740",
+      "market": "KOSPI",
+      "price": 4820.0,
+      "rate": 1.26
+    },
+    {
+      "name": "KODEX 200",
+      "code": "069500",
+      "market": "KOSPI",
+      "price": 79360.0,
+      "rate": -2.16
+    },
+    {
+      "name": "KODEX 레버리지",
+      "code": "122630",
+      "market": "KOSPI",
+      "price": 53155.0,
+      "rate": -4.35
+    },
+    {
+      "name": "KODEX 인버스",
+      "code": "114800",
+      "market": "KOSPI",
+      "price": 1259.0,
+      "rate": 2.36
+    }
+  ],
+  "gainers": [
+    {
+      "name": "뷰노",
+      "code": "338220",
+      "market": "KOSDAQ",
+      "price": 10380.0,
+      "rate": 29.91
+    },
+    {
+      "name": "파라택시스이더리움",
+      "code": "290560",
+      "market": "KOSDAQ",
+      "price": 3785.0,
+      "rate": 29.85
+    },
+    {
+      "name": "제논",
+      "code": "0158J0",
+      "market": "KOSDAQ",
+      "price": 50100.0,
+      "rate": 29.79
+    },
+    {
+      "name": "소마젠",
+      "code": "950200",
+      "market": "KOSDAQ",
+      "price": 8520.0,
+      "rate": 26.6
+    },
+    {
+      "name": "뉴온",
+      "code": "123840",
+      "market": "KOSDAQ",
+      "price": 3465.0,
+      "rate": 26.23
+    }
+  ],
+  "losers": [
+    {
+      "name": "엘티씨",
+      "code": "170920",
+      "market": "KOSDAQ",
+      "price": 40700.0,
+      "rate": -9.56
+    },
+    {
+      "name": "모델솔루션",
+      "code": "417970",
+      "market": "KOSDAQ",
+      "price": 9610.0,
+      "rate": -6.52
+    },
+    {
+      "name": "정원엔시스",
+      "code": "045510",
+      "market": "KOSDAQ",
+      "price": 1499.0,
+      "rate": -6.49
+    },
+    {
+      "name": "엑시온그룹",
+      "code": "069920",
+      "market": "KOSDAQ",
+      "price": 857.0,
+      "rate": -6.03
+    },
+    {
+      "name": "테스",
+      "code": "095610",
+      "market": "KOSDAQ",
+      "price": 97500.0,
+      "rate": -5.98
+    }
+  ],
+  "watch_kr": [
+    {
+      "name": "삼성전자",
+      "code": "005930",
+      "market": "KOSPI",
+      "price": 175700.0,
+      "rate": -2.98
+    },
+    {
+      "name": "SK하이닉스",
+      "code": "000660",
+      "market": "KOSPI",
+      "price": 1116000.0,
+      "rate": -3.54
+    },
+    {
+      "name": "현대차",
+      "code": "005380",
+      "market": "KOSPI",
+      "price": 319000.0,
+      "rate": 0.31
+    },
+    {
+      "name": "NAVER",
+      "code": "035420",
+      "market": "KOSPI",
+      "price": 158600.0,
+      "rate": 0.57
+    },
+    {
+      "name": "카카오",
+      "code": "035720",
+      "market": "KOSPI",
+      "price": 31550.0,
+      "rate": 0.64
+    }
+  ],
+  "watch_us": [
+    {
+      "name": "NVDA",
+      "ticker": "NVDA",
+      "price": 140.11,
+      "rate": -1.23
+    },
+    {
+      "name": "TSLA",
+      "ticker": "TSLA",
+      "price": 384.24,
+      "rate": -0.41
+    }
+  ],
+  "news": [
+    {
+      "time": "09:14",
+      "title": "'마지막 거래일' 코스피, 1%대 하락…삼전닉스 동반 약세"
+    },
+    {
+      "time": "09:13",
+      "title": "\"2월 25일 엔비디아 주가 떨어진다\"…7시간 고민한 AI의 새해 예언"
+    },
+    {
+      "time": "09:03",
+      "title": "삼성전자 -29%, 하이닉스 -37%…목표주가 확 떨어뜨렸다 [오늘 나온 보고서]"
+    },
+    {
+      "time": "08:58",
+      "title": "美 하원, 내년 2월 AI 안전 청문회 개최...AI 규제 강화 우려-[굿모닝 글로벌 이슈]"
+    },
+    {
+      "time": "08:51",
+      "title": "\"SK하이닉스, 中 데이터센터 증설 차질 영향…목표가 190만원으로 하향\"-신한"
+    },
+    {
+      "time": "08:40",
+      "title": "SK하이닉스 영업익 100조 전망에도 목표가 300만→190만 원 [이런국장 저런주식]"
+    }
+  ]
+}
